@@ -1,0 +1,1 @@
+# terraform-provider-branchmodulesuperb_impala
